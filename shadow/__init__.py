@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: CC0-1.0
 """shadow — Shadow projection physics (geometry + mirage + curvature)."""
 
 from shadow.shadow import (

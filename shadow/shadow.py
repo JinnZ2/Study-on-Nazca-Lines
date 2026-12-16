@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: CC0-1.0
 """
 shadow.py — Shadow Projection Physics (geometry + mirage + curvature)
 
