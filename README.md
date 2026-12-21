@@ -106,6 +106,12 @@ Shadow is treated as a mirror of form in the symbolic intelligence system:
 
 ---
 
+## Newer work (2026-12-21)
+
+Hypotheses from newer Nazca research (AI survey counts, walking viewers, trails then gathering, lunar alignment, water), each with source, read depth and the open gaps between them: [docs/NEWER_WORK_2026-12-21.md](docs/NEWER_WORK_2026-12-21.md). PROPOSED; the shadow model is unchanged.
+
+---
+
 ## Roadmap
 
 - [x] Python module for simulation (`shadow.py`)
